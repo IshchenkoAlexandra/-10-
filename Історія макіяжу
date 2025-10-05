@@ -1,0 +1,815 @@
+
+
+<!DOCTYPE html>
+
+<html lang="uk">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Еволюція Краси: Історія Макіяжу</title>
+
+    <style>
+
+        /* Базова стилізація */
+
+        body {
+
+            font-family: 'Georgia', serif;
+
+            line-height: 1.6;
+
+            margin: 0;
+
+            padding: 0;
+
+            background-color: #f8f5f2;
+
+            color: #333;
+
+        }
+
+        header {
+
+            background-color: #5d4a3e; /* Глибокий коричневий */
+
+            color: #fff;
+
+            padding: 40px 20px;
+
+            text-align: center;
+
+            border-bottom: 5px solid #a87d5b; /* Золотисто-коричневий акцент */
+
+        }
+
+        header h1 {
+
+            margin-bottom: 5px;
+
+            font-size: 2.5em;
+
+            letter-spacing: 2px;
+
+        }
+
+        header p {
+
+            font-style: italic;
+
+            font-size: 1.1em;
+
+        }
+
+        nav {
+
+            background-color: #e0e0e0;
+
+            padding: 10px 0;
+
+            text-align: center;
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 1000;
+
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+        }
+
+        nav a {
+
+            color: #5d4a3e;
+
+            text-decoration: none;
+
+            padding: 10px 15px;
+
+            margin: 0 5px;
+
+            font-weight: bold;
+
+            transition: background-color 0.3s;
+
+        }
+
+        nav a:hover {
+
+            background-color: #d1b49a;
+
+            color: #fff;
+
+        }
+
+        .container {
+
+            width: 80%;
+
+            margin: 0 auto;
+
+            padding: 20px 0;
+
+        }
+
+        section {
+
+            padding: 40px 0;
+
+            border-bottom: 1px solid #ccc;
+
+        }
+
+        section h2 {
+
+            color: #a87d5b;
+
+            font-size: 2em;
+
+            margin-bottom: 20px;
+
+            text-align: center;
+
+        }
+
+        .content-block {
+
+            background-color: #fff;
+
+            padding: 30px;
+
+            margin-bottom: 30px;
+
+            border-radius: 8px;
+
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+
+        }
+
+        .content-block h3 {
+
+            color: #5d4a3e;
+
+            border-bottom: 2px solid #e0e0e0;
+
+            padding-bottom: 5px;
+
+            margin-top: 0;
+
+        }
+
+        .era-table {
+
+            width: 100%;
+
+            border-collapse: collapse;
+
+            margin-top: 20px;
+
+        }
+
+        .era-table th, .era-table td {
+
+            border: 1px solid #e0e0e0;
+
+            padding: 12px;
+
+            text-align: left;
+
+        }
+
+        .era-table th {
+
+            background-color: #d1b49a;
+
+            color: #5d4a3e;
+
+        }
+
+        footer {
+
+            background-color: #5d4a3e;
+
+            color: #fff;
+
+            text-align: center;
+
+            padding: 20px 0;
+
+            margin-top: 30px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+    <header>
+
+        <h1>Еволюція Краси: Історія Макіяжу</h1>
+
+        <p>Від давньоєгипетських ритуалів до сучасних трендів – розкриваємо тисячолітню історію макіяжу.</p>
+
+    </header>
+
+
+    <nav>
+
+        <a href="#ancient">Стародавній Світ</a>
+
+        <a href="#middle_ages">Середньовіччя</a>
+
+        <a href="#18_19_centuries">XVIII-XIX ст.</a>
+
+        <a href="#20_century">XX Століття</a>
+
+        <a href="#21_century">XXI Століття</a>
+
+    </nav>
+
+
+    <div class="container">
+
+
+        <section id="ancient">
+
+            <h2>🏺 Стародавній Світ: Магія та Ритуал</h2>
+
+            <div class="content-block">
+
+                <h3>Стародавній Єгипет (бл. 4000 р. до н.е.)</h3>
+
+                <p><strong>Фокус: Макіяж як захист і соціальний маркер.</strong> Ключовий продукт – <strong>Коль (Kohl)</strong>. Це була не просто підводка, а суміш малахіту та сажі, що використовувалася для захисту очей від яскравого сонця та інфекцій. <strong>Зелена фарба</strong> для повік мала ритуальне значення. Макіяж був доступний і чоловікам, і жінкам як ознака статусу.</p>
+
+            </div>
+
+            <div class="content-block">
+
+                <h3>Стародавній Рим та Греція</h3>
+
+                <p><strong>Ідеал: Біла шкіра.</strong> Римляни використовували <strong>крейду</strong> та небезпечні свинцеві білила. Для рум’ян – червону <strong>фукус</strong> (морську водорість). Величезна увага приділялася догляду за тілом, оліям та пемзі для відбілювання зубів.</p>
+
+            </div>
+
+        </section>
+
+
+        <section id="middle_ages">
+
+            <h2>🏰 Середньовіччя та Відродження: Цнота vs. Яскравість</h2>
+
+            <div class="content-block">
+
+                <h3>Середньовіччя (V–XV ст.)</h3>
+
+                <p>Церква часто засуджувала відкрите використання косметики. <strong>Ідеал – бліда шкіра</strong> (ознака благородства). Жінки часто <strong>вищипували брови</strong> та волосся по лінії чола, щоб створити враження високого, інтелектуального лоба.</p>
+
+            </div>
+
+            <div class="content-block">
+
+                <h3>Епоха Відродження (XV–XVI ст.)</h3>
+
+                <p>Макіяж повертається, але ідеал блідості зберігається. Популярними стають <strong>білила</strong> (часто токсичні, на основі свинцю). У Венеції популярним стало **руде волосся**, яке висвітлювали на сонці, що символізувало моду та розкіш.</p>
+
+            </div>
+
+        </section>
+
+
+        <section id="18_19_centuries">
+
+            <h2>👑 XVIII-XIX Століття: Пудра та Стриманість</h2>
+
+            <div class="content-block">
+
+                <h3>Рококо (XVIII ст.)</h3>
+
+                <p>Макіяж як театральна маска: <strong>білосніжна, напудрена шкіра</strong>, яскраво-червоні рум’яна та губи. <strong>Мушки</strong> (шматочки оксамиту) використовувалися для маскування слідів хвороби або як кокетливий знак.</p>
+
+            </div>
+
+            <div class="content-block">
+
+                <h3>Вікторіанська Епоха (XIX ст.)</h3>
+
+                <p>Королева Вікторія проголосила макіяж непристойним. <strong>Ідеал – природна, здорова краса.</strong> Жінки вдавалися до таємних хитрощів: <strong>щипали щоки та кусали губи</strong> для природного кольору, щоб не використовувати відкрито косметику.</p>
+
+            </div>
+
+        </section>
+
+
+        <section id="20_century">
+
+            <h2>🎥 XX Століття: Революція та Індустрія Краси</h2>
+
+            <p>Це століття, коли макіяж став масовим і демократичним. З’явилися гіганти індустрії (Макс Фактор, Елізабет Арден).</p>
+
+            <table class="era-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Десятиліття</th>
+
+                        <th>Ключовий образ та інновація</th>
+
+                        <th>Ікони Стилю</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>**1920-ті**</td>
+
+                        <td>**Смокі-айз** та губи "бантиком" (купідів лук). Поява першої туші у тюбику.</td>
+
+                        <td>Коко Шанель, Клара Бау</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>**1950-ті**</td>
+
+                        <td>Жіночий гламур: ідеальний тон, чіткі **стрілки (cat-eye)**, яскрава помада.</td>
+
+                        <td>Мерилін Монро, Одрі Гепберн</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>**1960-ті**</td>
+
+                        <td>Фокус на **"лялькових" очах**, накладних віях. Макіяж як арт-об'єкт.</td>
+
+                        <td>Твіггі</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>**1980-ті**</td>
+
+                        <td>Експерименти: **яскраві, неонові тіні**, товсті брови, акцент на рум'янах.</td>
+
+                        <td>Мадонна</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <section id="21_century">
+
+            <h2>🤳 XXI Століття: Цифрова Епоха та Свобода</h2>
+
+            <div class="content-block">
+
+                <p><strong>Ключові тренди:</strong> Поява YouTube та Instagram як головних трендсеттерів. Домінування **Контурингу та Хайлайтера**. Співіснування повного макіяжу (Full Glam) з трендом на **"Чистий погляд" (Clean Look)**. Макіяж дедалі більше стає засобом самовираження для будь-якої статі.</p>
+
+            </div>
+
+        </section>
+
+
+    </div>
+
+
+    <footer>
+
+        <p>&copy; 2025 Еволюція Краси: Історія Макіяжу. Усі права захищені.</p>
+
+    </footer>
+
+
+</body>
+
+</html>
+
+
+
+<!DOCTYPE html>
+
+<html lang="uk">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Еволюція Краси: Історія Макіяжу</title>
+
+    <style>
+
+        /* Базова стилізація */
+
+        body {
+
+            font-family: 'Georgia', serif;
+
+            line-height: 1.6;
+
+            margin: 0;
+
+            padding: 0;
+
+            background-color: #f8f5f2;
+
+            color: #333;
+
+        }
+
+        header {
+
+            background-color: #5d4a3e; /* Глибокий коричневий */
+
+            color: #fff;
+
+            padding: 40px 20px;
+
+            text-align: center;
+
+            border-bottom: 5px solid #a87d5b; /* Золотисто-коричневий акцент */
+
+        }
+
+        header h1 {
+
+            margin-bottom: 5px;
+
+            font-size: 2.5em;
+
+            letter-spacing: 2px;
+
+        }
+
+        header p {
+
+            font-style: italic;
+
+            font-size: 1.1em;
+
+        }
+
+        nav {
+
+            background-color: #e0e0e0;
+
+            padding: 10px 0;
+
+            text-align: center;
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 1000;
+
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+        }
+
+        nav a {
+
+            color: #5d4a3e;
+
+            text-decoration: none;
+
+            padding: 10px 15px;
+
+            margin: 0 5px;
+
+            font-weight: bold;
+
+            transition: background-color 0.3s;
+
+        }
+
+        nav a:hover {
+
+            background-color: #d1b49a;
+
+            color: #fff;
+
+        }
+
+        .container {
+
+            width: 80%;
+
+            margin: 0 auto;
+
+            padding: 20px 0;
+
+        }
+
+        section {
+
+            padding: 40px 0;
+
+            border-bottom: 1px solid #ccc;
+
+        }
+
+        section h2 {
+
+            color: #a87d5b;
+
+            font-size: 2em;
+
+            margin-bottom: 20px;
+
+            text-align: center;
+
+        }
+
+        .content-block {
+
+            background-color: #fff;
+
+            padding: 30px;
+
+            margin-bottom: 30px;
+
+            border-radius: 8px;
+
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+
+        }
+
+        .content-block h3 {
+
+            color: #5d4a3e;
+
+            border-bottom: 2px solid #e0e0e0;
+
+            padding-bottom: 5px;
+
+            margin-top: 0;
+
+        }
+
+        .era-table {
+
+            width: 100%;
+
+            border-collapse: collapse;
+
+            margin-top: 20px;
+
+        }
+
+        .era-table th, .era-table td {
+
+            border: 1px solid #e0e0e0;
+
+            padding: 12px;
+
+            text-align: left;
+
+        }
+
+        .era-table th {
+
+            background-color: #d1b49a;
+
+            color: #5d4a3e;
+
+        }
+
+        footer {
+
+            background-color: #5d4a3e;
+
+            color: #fff;
+
+            text-align: center;
+
+            padding: 20px 0;
+
+            margin-top: 30px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+    <header>
+
+        <h1>Еволюція Краси: Історія Макіяжу</h1>
+
+        <p>Від давньоєгипетських ритуалів до сучасних трендів – розкриваємо тисячолітню історію макіяжу.</p>
+
+    </header>
+
+
+    <nav>
+
+        <a href="#ancient">Стародавній Світ</a>
+
+        <a href="#middle_ages">Середньовіччя</a>
+
+        <a href="#18_19_centuries">XVIII-XIX ст.</a>
+
+        <a href="#20_century">XX Століття</a>
+
+        <a href="#21_century">XXI Століття</a>
+
+    </nav>
+
+
+    <div class="container">
+
+
+        <section id="ancient">
+
+            <h2>🏺 Стародавній Світ: Магія та Ритуал</h2>
+
+            <div class="content-block">
+
+                <h3>Стародавній Єгипет (бл. 4000 р. до н.е.)</h3>
+
+                <p><strong>Фокус: Макіяж як захист і соціальний маркер.</strong> Ключовий продукт – <strong>Коль (Kohl)</strong>. Це була не просто підводка, а суміш малахіту та сажі, що використовувалася для захисту очей від яскравого сонця та інфекцій. <strong>Зелена фарба</strong> для повік мала ритуальне значення. Макіяж був доступний і чоловікам, і жінкам як ознака статусу.</p>
+
+            </div>
+
+            <div class="content-block">
+
+                <h3>Стародавній Рим та Греція</h3>
+
+                <p><strong>Ідеал: Біла шкіра.</strong> Римляни використовували <strong>крейду</strong> та небезпечні свинцеві білила. Для рум’ян – червону <strong>фукус</strong> (морську водорість). Величезна увага приділялася догляду за тілом, оліям та пемзі для відбілювання зубів.</p>
+
+            </div>
+
+        </section>
+
+
+        <section id="middle_ages">
+
+            <h2>🏰 Середньовіччя та Відродження: Цнота vs. Яскравість</h2>
+
+            <div class="content-block">
+
+                <h3>Середньовіччя (V–XV ст.)</h3>
+
+                <p>Церква часто засуджувала відкрите використання косметики. <strong>Ідеал – бліда шкіра</strong> (ознака благородства). Жінки часто <strong>вищипували брови</strong> та волосся по лінії чола, щоб створити враження високого, інтелектуального лоба.</p>
+
+            </div>
+
+            <div class="content-block">
+
+                <h3>Епоха Відродження (XV–XVI ст.)</h3>
+
+                <p>Макіяж повертається, але ідеал блідості зберігається. Популярними стають <strong>білила</strong> (часто токсичні, на основі свинцю). У Венеції популярним стало **руде волосся**, яке висвітлювали на сонці, що символізувало моду та розкіш.</p>
+
+            </div>
+
+        </section>
+
+
+        <section id="18_19_centuries">
+
+            <h2>👑 XVIII-XIX Століття: Пудра та Стриманість</h2>
+
+            <div class="content-block">
+
+                <h3>Рококо (XVIII ст.)</h3>
+
+                <p>Макіяж як театральна маска: <strong>білосніжна, напудрена шкіра</strong>, яскраво-червоні рум’яна та губи. <strong>Мушки</strong> (шматочки оксамиту) використовувалися для маскування слідів хвороби або як кокетливий знак.</p>
+
+            </div>
+
+            <div class="content-block">
+
+                <h3>Вікторіанська Епоха (XIX ст.)</h3>
+
+                <p>Королева Вікторія проголосила макіяж непристойним. <strong>Ідеал – природна, здорова краса.</strong> Жінки вдавалися до таємних хитрощів: <strong>щипали щоки та кусали губи</strong> для природного кольору, щоб не використовувати відкрито косметику.</p>
+
+            </div>
+
+        </section>
+
+
+        <section id="20_century">
+
+            <h2>🎥 XX Століття: Революція та Індустрія Краси</h2>
+
+            <p>Це століття, коли макіяж став масовим і демократичним. З’явилися гіганти індустрії (Макс Фактор, Елізабет Арден).</p>
+
+            <table class="era-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Десятиліття</th>
+
+                        <th>Ключовий образ та інновація</th>
+
+                        <th>Ікони Стилю</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>**1920-ті**</td>
+
+                        <td>**Смокі-айз** та губи "бантиком" (купідів лук). Поява першої туші у тюбику.</td>
+
+                        <td>Коко Шанель, Клара Бау</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>**1950-ті**</td>
+
+                        <td>Жіночий гламур: ідеальний тон, чіткі **стрілки (cat-eye)**, яскрава помада.</td>
+
+                        <td>Мерилін Монро, Одрі Гепберн</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>**1960-ті**</td>
+
+                        <td>Фокус на **"лялькових" очах**, накладних віях. Макіяж як арт-об'єкт.</td>
+
+                        <td>Твіггі</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>**1980-ті**</td>
+
+                        <td>Експерименти: **яскраві, неонові тіні**, товсті брови, акцент на рум'янах.</td>
+
+                        <td>Мадонна</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <section id="21_century">
+
+            <h2>🤳 XXI Століття: Цифрова Епоха та Свобода</h2>
+
+            <div class="content-block">
+
+                <p><strong>Ключові тренди:</strong> Поява YouTube та Instagram як головних трендсеттерів. Домінування **Контурингу та Хайлайтера**. Співіснування повного макіяжу (Full Glam) з трендом на **"Чистий погляд" (Clean Look)**. Макіяж дедалі більше стає засобом самовираження для будь-якої статі.</p>
+
+            </div>
+
+        </section>
+
+
+    </div>
+
+
+    <footer>
+
+        <p>&copy; 2025 Еволюція Краси: Історія Макіяжу. Усі права захищені.</p>
+
+    </footer>
+
+
+</body>
+
+</html>
+
+
